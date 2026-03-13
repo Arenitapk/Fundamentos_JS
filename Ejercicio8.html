@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 8</title>
+</head>
+<body>
+    <h1>
+        dandole al switch pai
+    </h1>
+    <script>
+     let dia = parseInt(prompt("Escriba un numero del 1 al 7: "));
+
+     let nombreDia;
+
+     switch(dia) {
+     case 1: nombreDia = "lunes"; break
+     case 2: nombreDia = "martes"; break
+     case 3: nombreDia = "miercoles"; break
+     case 4: nombreDia = "jueves"; break
+     case 5: nombreDia = "viernes"; break
+     case 6: nombreDia = "sabado"; break
+     case 7: nombreDia = "domingo"; break
+    default: nombreDia = "invalido manito"; break
+    }
+    
+    console.log("El dia numero: ", dia, " es: ", nombreDia);
+    
+    </script>
+</body>
+</html>

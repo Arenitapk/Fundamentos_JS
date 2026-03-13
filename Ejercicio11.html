@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 11</title>
+</head>
+<body>
+    <h1>
+        arrays de miedo
+    </h1>
+    <script>
+        let frutas = ["manzana", "banana", "naranja", "uvita"];
+
+        console.log(frutas[0]); // manzana como elemento primario 0 es primer elemento
+        console.log(frutas[3]); // uvita es el 4 elemento contando 0, 1, 2, [3] osea 4 elemento
+        console.log(frutas.length); // 4 total de elementos
+        //modificar
+        frutas [1] = "mango";
+
+        //Agregar al final
+        frutas.push("Mandarina");
+        console.log("frutas con Mandarina", frutas)
+        //eliminar el ultimo
+        frutas.pop();
+
+        console.log("frutas despues del pop()", frutas);
+    </script>
+</body>
+</html>

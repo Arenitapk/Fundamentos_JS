@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 12</title>
+</head>
+<body>
+    <h1>
+       for con array
+    </h1>
+    <script>
+        const colores=["Rojo","Verde","Azul","Amarillo"];
+
+        //Para cada color dentro de colores
+        //para cada ELEMENTO que este dentro del ARREGLO
+        for (const unColor of colores) {
+            console.log("color: ", unColor)
+        }
+
+        colores.forEach(unColorsito => {
+            console.log("recorriendo el arreglo, vamos en: ",unColorsito)
+        });
+
+        colores.map( elColorsito => {
+            console.log("Otro recorrido con MAP",elColorsito)
+        });
+
+        for (let index = 0; index < colores.length; index++) {
+            const element = colores[index];
+            console.log("recorrido con for tradicional, indice y valor", index,element)
+        }
+
+        const numeros = [10, 25, 30, 15, 20];
+        let suma = 0;
+
+        for (const num of numeros) {
+            suma += num;
+        }
+        console.log("suma total: ", suma);
+        console.log("Promedio: ", (suma/numeros.length));
+    </script>
+</body>
+</html>
